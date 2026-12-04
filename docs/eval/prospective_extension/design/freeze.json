@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "frozen_at_utc": "2026-12-03T19:13:08.454599+00:00",
+  "base_commit": "eebde1444bcc140d4d03adf76b74f9bfac229979",
+  "diagnosis_results_examined": false,
+  "sha256": {
+    "protocol.md": "56f4f0af9514edc6797a426cbc4e1731567f27db565a9020f4b5b61639916c1f",
+    "manifest.jsonl": "18b01452e5507333ed5c464d5307d95fb7e39e7fcc83f1ffbfce7284ef47d5a6"
+  }
+}

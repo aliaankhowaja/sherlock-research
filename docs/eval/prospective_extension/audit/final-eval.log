@@ -1,0 +1,2 @@
+eval: results identical to ../../docs/eval/results.json
+eval: 86 cases, sherlock exact 84, wrong 0, abstain 2; 0 expectation failure(s)

@@ -13,8 +13,10 @@ section "harness (python)"
 section "recorder (python/sherlock)"
 (cd python/sherlock && uv run pytest -q)
 
-section "evaluation check (regenerates docs/eval/results.json and diffs it against the committed file)"
-(cd python/sherlock && uv run python eval/run_eval.py --check ../../docs/eval/results.json)
+section "evaluation check (saves fresh results separately and compares with the archive)"
+eval_output_dir="$(mktemp -d /tmp/sherlock-verification-results.XXXXXX)"
+echo "Fresh evaluation artifacts: $eval_output_dir"
+(cd python/sherlock && uv run python eval/run_eval.py --check ../../docs/eval/results.json --out "$eval_output_dir")
 
 echo
 echo "All green."

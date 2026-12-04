@@ -1,0 +1,9 @@
+{
+  "case": "pilot/sequential_transform/0000",
+  "checks": 30,
+  "mismatches": 0,
+  "trials": 30,
+  "model_calls": 0,
+  "tokens": 0,
+  "network_attempts": 0
+}

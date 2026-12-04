@@ -1,0 +1,16 @@
+{
+  "fixed_trial_records": 14060,
+  "confirmatory_trial_records": 9720,
+  "additional_control_records": 180,
+  "confirmatory_instances": 243,
+  "excluded_pilot_instances": 36,
+  "fresh_process_g3_checks": 90,
+  "all_required_artifacts_present": true,
+  "all_deterministic_repetitions_match": true,
+  "held_out_sizes_and_fault_mechanisms_verified": true,
+  "natural_failure_claim": false,
+  "limitations": [
+    "All failures injected; inference limited to the specified synthetic generator.",
+    "Historical discarded-output archive mismatch remains unexplained and is retained as a limitation."
+  ]
+}

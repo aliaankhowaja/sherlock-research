@@ -1,0 +1,187 @@
+{
+  "fixed_trials": 14060,
+  "sampled_trials": 9720,
+  "additional_control_trials": 180,
+  "additional_control_cases": 9,
+  "confirmatory_instances": 243,
+  "pilot_instances": 36,
+  "g3_subset_checks": 90,
+  "g3_summaries": [
+    {
+      "case": "pilot/parallel_join/0000",
+      "checks": 30,
+      "mismatches": 0,
+      "trials": 30,
+      "model_calls": 0,
+      "tokens": 0,
+      "network_attempts": 0
+    },
+    {
+      "case": "pilot/sequential_transform/0000",
+      "checks": 30,
+      "mismatches": 0,
+      "trials": 30,
+      "model_calls": 0,
+      "tokens": 0,
+      "network_attempts": 0
+    },
+    {
+      "case": "pilot/structured_invoice/0000",
+      "checks": 30,
+      "mismatches": 0,
+      "trials": 30,
+      "model_calls": 0,
+      "tokens": 0,
+      "network_attempts": 0
+    }
+  ],
+  "g3_timing": [
+    {
+      "method": "gcjr_reimplementation",
+      "runs": 18,
+      "mean_search_elapsed_s": 4.389204699555555,
+      "mean_policy_only_s": 6.553777777777778e-05,
+      "mean_with_shared_setup_s": 6.4130616723888885,
+      "replay_executions": 78,
+      "unsupported_completeness": 0
+    },
+    {
+      "method": "sherlock_production",
+      "runs": 18,
+      "mean_search_elapsed_s": 10.469781580666666,
+      "mean_policy_only_s": 0.0005715577222222222,
+      "mean_with_shared_setup_s": 12.4936385535,
+      "replay_executions": 186,
+      "unsupported_completeness": 0
+    },
+    {
+      "method": "sherlock_direct",
+      "runs": 18,
+      "mean_search_elapsed_s": 9.453374326833334,
+      "mean_policy_only_s": 0.00016808505555555555,
+      "mean_with_shared_setup_s": 11.477231299666666,
+      "replay_executions": 168,
+      "unsupported_completeness": 0
+    },
+    {
+      "method": "exhaustive",
+      "runs": 18,
+      "mean_search_elapsed_s": 15.197445883444445,
+      "mean_policy_only_s": 0.00019097522222222223,
+      "mean_with_shared_setup_s": 17.221302856277777,
+      "replay_executions": 270,
+      "unsupported_completeness": 0
+    },
+    {
+      "method": "singleton_only",
+      "runs": 18,
+      "mean_search_elapsed_s": 4.054199517888889,
+      "mean_policy_only_s": 6.525061111111111e-05,
+      "mean_with_shared_setup_s": 6.078056490722222,
+      "replay_executions": 72,
+      "unsupported_completeness": 0
+    }
+  ],
+  "g3_paired_fixed_case_timing": [
+    {
+      "comparison": "direct_minus_gcjr_reimplementation",
+      "matched_source_count": 2,
+      "source_mean_seconds": {
+        "pilot/parallel_join/0000": 4.051397351166667,
+        "pilot/sequential_transform/0000": 3.0346062321666665
+      },
+      "mean_seconds": 3.5430017916666667,
+      "range_seconds": [
+        3.0346062321666665,
+        4.051397351166667
+      ]
+    },
+    {
+      "comparison": "direct_minus_sherlock_production",
+      "matched_source_count": 3,
+      "source_mean_seconds": {
+        "pilot/parallel_join/0000": -1.0132481911666666,
+        "pilot/sequential_transform/0000": -1.0157180846666667,
+        "pilot/structured_invoice/0000": -1.0202554856666666
+      },
+      "mean_seconds": -1.0164072538333333,
+      "range_seconds": [
+        -1.0202554856666666,
+        -1.0132481911666666
+      ]
+    },
+    {
+      "comparison": "direct_minus_exhaustive",
+      "matched_source_count": 3,
+      "source_mean_seconds": {
+        "pilot/parallel_join/0000": -7.096667701333333,
+        "pilot/sequential_transform/0000": -9.125657790166667,
+        "pilot/structured_invoice/0000": -1.0098891783333332
+      },
+      "mean_seconds": -5.744071556611111,
+      "range_seconds": [
+        -9.125657790166667,
+        -1.0098891783333332
+      ]
+    }
+  ],
+  "certificate_counts_across_all_logged_orders_budgets": {
+    "fixed": {
+      "raw_complete_trials": 5207,
+      "unsupported_by_observations": 171,
+      "contradicted_by_gold": 60
+    },
+    "sampled": {
+      "raw_complete_trials": 3785,
+      "unsupported_by_observations": 451,
+      "contradicted_by_gold": 0
+    }
+  },
+  "claim_scope": "injected controlled and sampled synthetic workflows; no natural-failure or deployment prevalence claim",
+  "python": "3.13.18",
+  "hardware": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  8\nOn-line CPU(s) list:                     0-7\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Xeon(R) CPU @ 2.30GHz\nCPU family:                              6\nModel:                                   63\nThread(s) per core:                      2\nCore(s) per socket:                      4\nSocket(s):                               1\nStepping:                                0\nBogoMIPS:                                4599.99\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid xsaveopt arat md_clear arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               128 KiB (4 instances)\nL1i cache:                               128 KiB (4 instances)\nL2 cache:                                1 MiB (4 instances)\nL3 cache:                                45 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-7\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Mitigation; Aligned branch/return thunks\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Mitigation; PTE Inversion\nVulnerability Mds:                       Mitigation; Clear CPU buffers; SMT Host state unknown\nVulnerability Meltdown:                  Mitigation; PTI\nVulnerability Mmio stale data:           Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; IBRS\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI SW loop, KVM SW loop\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+  "source_sha256": {
+    "python/sherlock/eval/ablate_planted.py": "674f3117b07f20d80c533880da22a53014c5953e00b3fe50748c24abde5dd2d2",
+    "python/sherlock/eval/ablate_search.py": "e703343cb630f4f5f700863854a420f64bc828c5cb06550022eb2cd7f2ab55f9",
+    "python/sherlock/eval/additional_controls.py": "169c7b0dc6224f575d44c94fa4825485ef3da62bc0865a1c2f626504ec27087c",
+    "python/sherlock/eval/baselines.py": "c2a0c3fa8849126c344043ef701d6dfa1ce61c49b2f738db969d4a08283c53f3",
+    "python/sherlock/eval/checkpoint_validation.py": "0793111904091e116625689085bcbd7eba95d8717513f5373c47564d197832ef",
+    "python/sherlock/eval/convert_public_traces.py": "f2cdec78c9acc0869aafc7f8d18c9d89edce7b5637d0438cdd6eb51e9d484fdd",
+    "python/sherlock/eval/enumeration_policy.py": "b71d7c671aef13ece38f4463e74211e749d6118ce59ea27b7340a81b98daeb4a",
+    "python/sherlock/eval/evidence_search.py": "ab882c8bedb171a039f71f0b97ad0e9ce1bf4ed026e902a6bb70253c8b5ba231",
+    "python/sherlock/eval/execution_gold.py": "cc6c7d38b8dce1675688cf7dc22169b3253bde0ee29a51b7d29866fe90e200ae",
+    "python/sherlock/eval/final_comparison.py": "364c8c71c28ba71d832e3f61676f881f4ebfdf669c0c1be885345f896e546954",
+    "python/sherlock/eval/final_replay.py": "23c4cc8644c10027910db6fb3d056792dcccc6e7ac1b377fbf40b07054beebb2",
+    "python/sherlock/eval/final_replay_report.py": "7f7101f172c40d1d5a84ef1cb66447e233772486025ac7160f413a785fc45738",
+    "python/sherlock/eval/final_replay_server.py": "4d75138bf728f8bcda60a33e9687bdb0d9928e768e075541c0e6a3b8c624ef1e",
+    "python/sherlock/eval/g1_eval.py": "136c51891baaa4441faced0fbe077dc45924fc1cb2d0f0639f8a637d30da1671",
+    "python/sherlock/eval/g1_gen.py": "623fed58057795af012a9184eba52c40274d3d4300da83bf96be5664ac5f40f3",
+    "python/sherlock/eval/g3_transfer_recheck.py": "18c4f2ebe23e843ec7e1b518a2577e678bc124601ff24fb260c3833ff4a15f36",
+    "python/sherlock/eval/g3_transfer_team.py": "318da65867f48007afc7e205d01673b7f0adb50a7bbd8737084c84f198f13b23",
+    "python/sherlock/eval/g3_transfer_validation.py": "efa3114e7d8334336af2ba582180b00720209276bfabcfe255d07411cc3dab1f",
+    "python/sherlock/eval/gcjr_graph.py": "74c9c7a4cc47d4c0f0e743667bb529e92a9e5028ba0d73880ea0fbbb84259fdf",
+    "python/sherlock/eval/live_policy_timing.py": "e99bab0bc09e1ec56204d5a34645be30c0121554b40cb34b03cd8df96e1aa3da",
+    "python/sherlock/eval/pipeline_g1.py": "b03c97be81a6bf89b96f5ad013e1eb78b2230489c636ecba43c79ed9268a4aed",
+    "python/sherlock/eval/public_g1.py": "c86b032c249abbb3cb6681a9f61c9b4e430bf3b065fa20d63f77f8033235e319",
+    "python/sherlock/eval/public_g1_api.py": "d686be489f761b7fe390816bc2fffb3236b71b1cadecd1d94e02c797df4e6a31",
+    "python/sherlock/eval/replay_asgi.py": "f6cdf737b64d0266f888e90148d78057b6baed4544ed082e40c41f209624c8b4",
+    "python/sherlock/eval/replay_corpus.py": "a3caa47bdf6fe6d200a729644c9208abc8849342ce5fb933066b379ce77bdc2e",
+    "python/sherlock/eval/report_ablations.py": "9892e3cf9f7ee4b5b94feebc6c31e560f8c7f5dd4a4341c16e02a239f5287954",
+    "python/sherlock/eval/report_complete_evidence.py": "0f64335c3ad618ab76a73413bc0c3581725cce3472b557fcbaa81a3887c2a355",
+    "python/sherlock/eval/report_final_comparison.py": "5a126efc0db5c351f1a26086acf20fbb8f27402afc5a3707a0fc0d7c9c3983a5",
+    "python/sherlock/eval/report_sampled_transfer.py": "283c74302cd317a8ce156247b683e130c0505dd4ebb26322c16df93b186f7d8d",
+    "python/sherlock/eval/report_server_replay.py": "e05cff977cb88ec5441e018c59ad17acf113ddba0a5921f08f7c886414423802",
+    "python/sherlock/eval/run_eval.py": "a4125b2362921288bf875e32a54db90e0298e109cd04497719f30386f1e02af7",
+    "python/sherlock/eval/sampled_transfer.py": "07c41bfef149fe67775cdd5a044f79fa099b4e17ab3d7057b69cf544e27bcfb4",
+    "python/sherlock/eval/score.py": "201738ce492c0bb45573ed12238e532666820380d0285b3d4f4586049a2020a2",
+    "python/sherlock/eval/seal_complete_evidence.py": "9e67f2a70bd33c394352cc47402d945ae7c4e6a63a2f33be524e961ee56571d2",
+    "python/sherlock/eval/search_efficiency.py": "498344da7ecb82a8e5aa3185b7f99f1923352e80813c59873ccfa99cedf268ea",
+    "python/sherlock/eval/selector_holdout.py": "833d3930e09f611d5ac9406d2d194ea31703469832d01a9da0aac0e091dab925",
+    "python/sherlock/eval/shared_gcjr.py": "6e2a702af6e4eba4a64236f416494a3c7b165ad764a5a5fbe8f14ff127247756",
+    "python/sherlock/eval/summarize_policy_timing.py": "e8f630e416330721014db416040296bcb2214c536507bec84f82748f8fa81f77",
+    "python/sherlock/eval/validate_gcjr_graph.py": "4cc00216ac6415b525f4d18261f4961ed06122d421864b892bc0177f70207494",
+    "python/sherlock/eval/verify_experiment_release.py": "090f8d9fb3c03fe206cfe2efec702d95c348b871808f1098d1ce17a21dc796f3"
+  },
+  "lock_sha256": "14975136a53c899c60a544044607b4999d60890c5b81ba0e86d81248cfa9dd5f",
+  "license_sha256": "15178f83bb0591b8c826a69b2e29acbeb41c4161f131e4c3d7f78ec11b4517f7"
+}

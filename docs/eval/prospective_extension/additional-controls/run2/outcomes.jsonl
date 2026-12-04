@@ -1,0 +1,288 @@
+{"case": "disjoint_pairs", "subset": [], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["a"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["b"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["c"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["d"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["irrelevant"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["a", "b"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["a", "c"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["a", "d"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["a", "irrelevant"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["b", "c"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["b", "d"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["b", "irrelevant"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["c", "d"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["c", "irrelevant"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["d", "irrelevant"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["a", "b", "c"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["a", "b", "d"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["a", "b", "irrelevant"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["a", "c", "d"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["a", "c", "irrelevant"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["a", "d", "irrelevant"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["b", "c", "d"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["b", "c", "irrelevant"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["b", "d", "irrelevant"], "verdict": "fail"}
+{"case": "disjoint_pairs", "subset": ["c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["a", "b", "c", "d"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["a", "b", "c", "irrelevant"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["a", "b", "d", "irrelevant"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["a", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["b", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "disjoint_pairs", "subset": ["a", "b", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "shared_pairs", "subset": [], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["a"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["b"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["c"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["d"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["irrelevant"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["a", "b"], "verdict": "pass"}
+{"case": "shared_pairs", "subset": ["a", "c"], "verdict": "pass"}
+{"case": "shared_pairs", "subset": ["a", "d"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["a", "irrelevant"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["b", "c"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["b", "d"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["b", "irrelevant"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["c", "d"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["c", "irrelevant"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["d", "irrelevant"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["a", "b", "c"], "verdict": "pass"}
+{"case": "shared_pairs", "subset": ["a", "b", "d"], "verdict": "pass"}
+{"case": "shared_pairs", "subset": ["a", "b", "irrelevant"], "verdict": "pass"}
+{"case": "shared_pairs", "subset": ["a", "c", "d"], "verdict": "pass"}
+{"case": "shared_pairs", "subset": ["a", "c", "irrelevant"], "verdict": "pass"}
+{"case": "shared_pairs", "subset": ["a", "d", "irrelevant"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["b", "c", "d"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["b", "c", "irrelevant"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["b", "d", "irrelevant"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["a", "b", "c", "d"], "verdict": "pass"}
+{"case": "shared_pairs", "subset": ["a", "b", "c", "irrelevant"], "verdict": "pass"}
+{"case": "shared_pairs", "subset": ["a", "b", "d", "irrelevant"], "verdict": "pass"}
+{"case": "shared_pairs", "subset": ["a", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "shared_pairs", "subset": ["b", "c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "shared_pairs", "subset": ["a", "b", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": [], "verdict": "fail"}
+{"case": "mixed_alternatives", "subset": ["a"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["b"], "verdict": "fail"}
+{"case": "mixed_alternatives", "subset": ["c"], "verdict": "fail"}
+{"case": "mixed_alternatives", "subset": ["d"], "verdict": "fail"}
+{"case": "mixed_alternatives", "subset": ["irrelevant"], "verdict": "fail"}
+{"case": "mixed_alternatives", "subset": ["a", "b"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["a", "c"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["a", "d"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["a", "irrelevant"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["b", "c"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["b", "d"], "verdict": "fail"}
+{"case": "mixed_alternatives", "subset": ["b", "irrelevant"], "verdict": "fail"}
+{"case": "mixed_alternatives", "subset": ["c", "d"], "verdict": "fail"}
+{"case": "mixed_alternatives", "subset": ["c", "irrelevant"], "verdict": "fail"}
+{"case": "mixed_alternatives", "subset": ["d", "irrelevant"], "verdict": "fail"}
+{"case": "mixed_alternatives", "subset": ["a", "b", "c"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["a", "b", "d"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["a", "b", "irrelevant"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["a", "c", "d"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["a", "c", "irrelevant"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["a", "d", "irrelevant"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["b", "c", "d"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["b", "c", "irrelevant"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["b", "d", "irrelevant"], "verdict": "fail"}
+{"case": "mixed_alternatives", "subset": ["c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "mixed_alternatives", "subset": ["a", "b", "c", "d"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["a", "b", "c", "irrelevant"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["a", "b", "d", "irrelevant"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["a", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["b", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "mixed_alternatives", "subset": ["a", "b", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "same_agent_pair", "subset": [], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["a"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["b"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["c"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["d"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["irrelevant"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["a", "b"], "verdict": "pass"}
+{"case": "same_agent_pair", "subset": ["a", "c"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["a", "d"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["a", "irrelevant"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["b", "c"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["b", "d"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["b", "irrelevant"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["c", "d"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["c", "irrelevant"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["d", "irrelevant"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["a", "b", "c"], "verdict": "pass"}
+{"case": "same_agent_pair", "subset": ["a", "b", "d"], "verdict": "pass"}
+{"case": "same_agent_pair", "subset": ["a", "b", "irrelevant"], "verdict": "pass"}
+{"case": "same_agent_pair", "subset": ["a", "c", "d"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["a", "c", "irrelevant"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["a", "d", "irrelevant"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["b", "c", "d"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["b", "c", "irrelevant"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["b", "d", "irrelevant"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["a", "b", "c", "d"], "verdict": "pass"}
+{"case": "same_agent_pair", "subset": ["a", "b", "c", "irrelevant"], "verdict": "pass"}
+{"case": "same_agent_pair", "subset": ["a", "b", "d", "irrelevant"], "verdict": "pass"}
+{"case": "same_agent_pair", "subset": ["a", "c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["b", "c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "same_agent_pair", "subset": ["a", "b", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "sequential_pair", "subset": [], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["a"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["b"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["c"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["d"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["irrelevant"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["a", "b"], "verdict": "pass"}
+{"case": "sequential_pair", "subset": ["a", "c"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["a", "d"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["a", "irrelevant"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["b", "c"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["b", "d"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["b", "irrelevant"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["c", "d"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["c", "irrelevant"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["d", "irrelevant"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["a", "b", "c"], "verdict": "pass"}
+{"case": "sequential_pair", "subset": ["a", "b", "d"], "verdict": "pass"}
+{"case": "sequential_pair", "subset": ["a", "b", "irrelevant"], "verdict": "pass"}
+{"case": "sequential_pair", "subset": ["a", "c", "d"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["a", "c", "irrelevant"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["a", "d", "irrelevant"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["b", "c", "d"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["b", "c", "irrelevant"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["b", "d", "irrelevant"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["a", "b", "c", "d"], "verdict": "pass"}
+{"case": "sequential_pair", "subset": ["a", "b", "c", "irrelevant"], "verdict": "pass"}
+{"case": "sequential_pair", "subset": ["a", "b", "d", "irrelevant"], "verdict": "pass"}
+{"case": "sequential_pair", "subset": ["a", "c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["b", "c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "sequential_pair", "subset": ["a", "b", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "necessary_triple", "subset": [], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["b"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["c"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["d"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a", "b"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a", "c"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a", "d"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["b", "c"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["b", "d"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["b", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["c", "d"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["c", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["d", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a", "b", "c"], "verdict": "pass"}
+{"case": "necessary_triple", "subset": ["a", "b", "d"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a", "b", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a", "c", "d"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a", "c", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a", "d", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["b", "c", "d"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["b", "c", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["b", "d", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a", "b", "c", "d"], "verdict": "pass"}
+{"case": "necessary_triple", "subset": ["a", "b", "c", "irrelevant"], "verdict": "pass"}
+{"case": "necessary_triple", "subset": ["a", "b", "d", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a", "c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["b", "c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "necessary_triple", "subset": ["a", "b", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": [], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["a"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["b"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["c"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["d"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["irrelevant"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["a", "b"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["a", "c"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["a", "d"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["a", "irrelevant"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["b", "c"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["b", "d"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["b", "irrelevant"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["c", "d"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["c", "irrelevant"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["d", "irrelevant"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["a", "b", "c"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["a", "b", "d"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["a", "b", "irrelevant"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["a", "c", "d"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["a", "c", "irrelevant"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["a", "d", "irrelevant"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["b", "c", "d"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["b", "c", "irrelevant"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["b", "d", "irrelevant"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["a", "b", "c", "d"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["a", "b", "c", "irrelevant"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["a", "b", "d", "irrelevant"], "verdict": "fail"}
+{"case": "nonmonotone_alternative", "subset": ["a", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["b", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "nonmonotone_alternative", "subset": ["a", "b", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "missing_singleton", "subset": [], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["a"], "verdict": "unknown"}
+{"case": "missing_singleton", "subset": ["b"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["c"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["d"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["irrelevant"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["a", "b"], "verdict": "pass"}
+{"case": "missing_singleton", "subset": ["a", "c"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["a", "d"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["a", "irrelevant"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["b", "c"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["b", "d"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["b", "irrelevant"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["c", "d"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["c", "irrelevant"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["d", "irrelevant"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["a", "b", "c"], "verdict": "pass"}
+{"case": "missing_singleton", "subset": ["a", "b", "d"], "verdict": "pass"}
+{"case": "missing_singleton", "subset": ["a", "b", "irrelevant"], "verdict": "pass"}
+{"case": "missing_singleton", "subset": ["a", "c", "d"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["a", "c", "irrelevant"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["a", "d", "irrelevant"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["b", "c", "d"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["b", "c", "irrelevant"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["b", "d", "irrelevant"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["a", "b", "c", "d"], "verdict": "pass"}
+{"case": "missing_singleton", "subset": ["a", "b", "c", "irrelevant"], "verdict": "pass"}
+{"case": "missing_singleton", "subset": ["a", "b", "d", "irrelevant"], "verdict": "pass"}
+{"case": "missing_singleton", "subset": ["a", "c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["b", "c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "missing_singleton", "subset": ["a", "b", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": [], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["a"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["b"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["c"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["d"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["irrelevant"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["a", "b"], "verdict": "unknown"}
+{"case": "dominated_unknown", "subset": ["a", "c"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["a", "d"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["a", "irrelevant"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["b", "c"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["b", "d"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["b", "irrelevant"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["c", "d"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["c", "irrelevant"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["d", "irrelevant"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["a", "b", "c"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["a", "b", "d"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["a", "b", "irrelevant"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["a", "c", "d"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["a", "c", "irrelevant"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["a", "d", "irrelevant"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["b", "c", "d"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["b", "c", "irrelevant"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["b", "d", "irrelevant"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["a", "b", "c", "d"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["a", "b", "c", "irrelevant"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["a", "b", "d", "irrelevant"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["a", "c", "d", "irrelevant"], "verdict": "pass"}
+{"case": "dominated_unknown", "subset": ["b", "c", "d", "irrelevant"], "verdict": "fail"}
+{"case": "dominated_unknown", "subset": ["a", "b", "c", "d", "irrelevant"], "verdict": "pass"}

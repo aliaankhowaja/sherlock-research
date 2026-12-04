@@ -1,0 +1,1 @@
+{"events": {"e0": {"sku": "item0", "subtotal": 78}, "e1": {"sku": "item1", "subtotal": 12}, "e2": {"sku": "item2", "subtotal": 108}, "irrelevant": 99}, "output": "198", "tool_calls": [{"request": "{\"sku\": \"item0\"}", "response": 13}, {"request": "{\"sku\": \"item1\"}", "response": 2}, {"request": "{\"sku\": \"item2\"}", "response": 12}], "verdict": "pass"}

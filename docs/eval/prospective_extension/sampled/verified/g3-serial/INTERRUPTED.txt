@@ -1,0 +1,4 @@
+This attempt was interrupted by the daemon/server restart before producing a
+summary for the parallel case. Retained partial checks and timings are not used
+in the final report. The exhaustive control also changed to an independent
+implementation during this attempt; it is superseded by final-release/.

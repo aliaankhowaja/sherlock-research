@@ -1,0 +1,17 @@
+{
+  "source_sha256": {
+    "final_comparison.py": "364c8c71c28ba71d832e3f61676f881f4ebfdf669c0c1be885345f896e546954",
+    "execution_gold.py": "cc6c7d38b8dce1675688cf7dc22169b3253bde0ee29a51b7d29866fe90e200ae",
+    "gcjr_graph.py": "74c9c7a4cc47d4c0f0e743667bb529e92a9e5028ba0d73880ea0fbbb84259fdf",
+    "evidence_search.py": "ab882c8bedb171a039f71f0b97ad0e9ce1bf4ed026e902a6bb70253c8b5ba231"
+  },
+  "frozen_design": {
+    "frozen_at_utc": "2026-12-03T19:19:30.510039+00:00",
+    "diagnosis_results_examined": false,
+    "sha256": {
+      "completion-protocol-v2.md": "bd19fb1d1cf8c7b662ddf4ab422e9e20af4d7a3de90f229116ca807ce8dace61",
+      "controlled-manifest-v2.jsonl": "f8cfe7908f5d49b713664fc7ae48d7efd5ac6470632ff558c310db109d62b0c0",
+      "freeze.json": "2251397ec70305df6461341018b64476827273605bab3a34afe189a3c650670d"
+    }
+  }
+}

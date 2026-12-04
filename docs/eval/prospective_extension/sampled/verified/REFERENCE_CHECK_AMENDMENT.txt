@@ -1,0 +1,1 @@
+Before this rerun, replace assumed clean-reference success with independently computed task answers. No cases, candidates, intervention semantics, sample sizes or statistical rules change. Prior results and original source are retained in the parent directory. The rerun must agree with prior non-timing trial outputs; any differences require investigation.

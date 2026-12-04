@@ -1,0 +1,8 @@
+{
+  "fresh_process_agreement_excluding_timing": true,
+  "cases": 12,
+  "shared_eligible": 6,
+  "cases_with_mismatches": 3,
+  "cases_with_unknown": 3,
+  "executions_per_run": 396
+}

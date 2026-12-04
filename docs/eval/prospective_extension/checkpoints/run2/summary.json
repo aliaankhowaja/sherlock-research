@@ -1,0 +1,7 @@
+{
+  "subset_checks": 384,
+  "mismatches": 0,
+  "clean_reference_checks": 12,
+  "backend": "LangGraph in-memory checkpoint, independent event/check implementation",
+  "scope": "authored fixtures, not production Sherlock G3 or solver corpus"
+}

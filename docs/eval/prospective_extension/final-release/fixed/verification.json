@@ -1,0 +1,22 @@
+{
+  "repeat_checks_passed": true,
+  "trial_records": 14060,
+  "timing_records": 720,
+  "checkpoint_checks": 384,
+  "python": "3.13.18",
+  "platform": "Linux-6.8.0-1074-gcp-x86_64-with-glibc2.35",
+  "cpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  8\nOn-line CPU(s) list:                     0-7\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Xeon(R) CPU @ 2.30GHz\nCPU family:                              6\nModel:                                   63\nThread(s) per core:                      2\nCore(s) per socket:                      4\nSocket(s):                               1\nStepping:                                0\nBogoMIPS:                                4599.99\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid xsaveopt arat md_clear arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               128 KiB (4 instances)\nL1i cache:                               128 KiB (4 instances)\nL2 cache:                                1 MiB (4 instances)\nL3 cache:                                45 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-7\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Mitigation; Aligned branch/return thunks\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Mitigation; PTE Inversion\nVulnerability Mds:                       Mitigation; Clear CPU buffers; SMT Host state unknown\nVulnerability Meltdown:                  Mitigation; PTI\nVulnerability Mmio stale data:           Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; IBRS\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI SW loop, KVM SW loop\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+  "source_sha256": {
+    "python/sherlock/eval/report_final_comparison.py": "5a126efc0db5c351f1a26086acf20fbb8f27402afc5a3707a0fc0d7c9c3983a5",
+    "python/sherlock/eval/final_comparison.py": "364c8c71c28ba71d832e3f61676f881f4ebfdf669c0c1be885345f896e546954",
+    "python/sherlock/eval/verify_experiment_release.py": "090f8d9fb3c03fe206cfe2efec702d95c348b871808f1098d1ce17a21dc796f3",
+    "python/sherlock/eval/execution_gold.py": "cc6c7d38b8dce1675688cf7dc22169b3253bde0ee29a51b7d29866fe90e200ae",
+    "python/sherlock/eval/gcjr_graph.py": "74c9c7a4cc47d4c0f0e743667bb529e92a9e5028ba0d73880ea0fbbb84259fdf",
+    "python/sherlock/eval/checkpoint_validation.py": "0793111904091e116625689085bcbd7eba95d8717513f5373c47564d197832ef",
+    "python/sherlock/eval/evidence_search.py": "ab882c8bedb171a039f71f0b97ad0e9ce1bf4ed026e902a6bb70253c8b5ba231",
+    "python/sherlock/src/sherlock/search.py": "616c29753c4776d2b307d30b82c9043e0dda2b7b95ea95ebffb7a422828ded54",
+    "scripts/prospective-experiments.sh": "6e9de0be4f387e17a887882a403901ed41cfc154cdfe6642058cb3eae54f71f9",
+    "LICENSE": "15178f83bb0591b8c826a69b2e29acbeb41c4161f131e4c3d7f78ec11b4517f7",
+    "python/sherlock/uv.lock": "14975136a53c899c60a544044607b4999d60890c5b81ba0e86d81248cfa9dd5f"
+  }
+}

@@ -1,0 +1,1 @@
+{"events": {"e0": 42, "e1": 34, "e2": 39, "irrelevant": 99}, "output": "115", "tool_calls": [], "verdict": "pass"}
