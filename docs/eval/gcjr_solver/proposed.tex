@@ -1,0 +1,32 @@
+% Proposed addition for review.
+On the 185 retained solver recordings, we compared four search policies using
+the same configuration-restoration verdicts for six conditions per question.
+At full budget, all four recovered the unrestricted family on all 740
+conditions whose repairs lay within the GCJR graph domain. The remaining
+370 required jointly restoring extraction and formatting, two sequential
+events. GCJR correctly certified an empty domain-relative family on each.
+Both Sherlock policies and exhaustive enumeration recovered all 370 pairs.
+With one query, GCJR recovered 740 of 1,110 unrestricted families, compared
+with 370 for production Sherlock and 391 for direct evidence.
+The comparison measures search under a common intervention on recordings
+selected for successful replay and search agreement. It does not evaluate
+GCJR's original clean-message replacement intervention.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lrrr}
+\hline
+Policy & Exact & Common & Queries \\
+\hline
+GCJR graph rule & 740 & 740 & 1,480 \\
+Sherlock production & 1,110 & 740 & 3,330 \\
+Sherlock direct evidence & 1,110 & 740 & 2,775 \\
+Exhaustive & 1,110 & 740 & 3,330 \\
+\hline
+\end{tabular}
+\caption{Full-budget unrestricted family recovery across all 1,110
+conditions and the 740 common-domain conditions. Queries count additional
+restoration verdicts across all conditions. GCJR certifies its graph domain;
+the other policies certify the eligible restoration universe.}
+\label{tab:solver-graph-policy}
+\end{table}

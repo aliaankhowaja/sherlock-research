@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="570" viewBox="0 0 860 570"><rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" fill="#222">
+<text x="28" y="28" font-size="20">Recovery and certification across 1,110 conditions</text>
+<text x="28" y="52" fill="#145a91">Solid: unrestricted exact recovery</text>
+<text x="360" y="52" fill="#b14b18">Dashed: complete within method domain</text>
+<text x="75" y="89" font-size="17">GCJR</text>
+<path d="M75 245.0h320" stroke="#ddd"/><text x="70" y="249.0" text-anchor="end" font-size="12">0%</text>
+<path d="M75 175.0h320" stroke="#ddd"/><text x="70" y="179.0" text-anchor="end" font-size="12">50%</text>
+<path d="M75 105.0h320" stroke="#ddd"/><text x="70" y="109.0" text-anchor="end" font-size="12">100%</text>
+<text x="75" y="266" text-anchor="middle">1</text>
+<text x="120" y="266" text-anchor="middle">2</text>
+<text x="165" y="266" text-anchor="middle">3</text>
+<text x="210" y="266" text-anchor="middle">4</text>
+<text x="255" y="266" text-anchor="middle">5</text>
+<text x="300" y="266" text-anchor="middle">6</text>
+<text x="345" y="266" text-anchor="middle">7</text>
+<text x="390" y="266" text-anchor="middle">40</text>
+<polyline points="75,151.67 120,151.67 165,151.67 210,151.67 255,151.67 300,151.67 345,151.67 390,151.67" fill="none" stroke="#145a91" stroke-width="3" stroke-dasharray=""/>
+<polyline points="75,151.67 120,105.00 165,105.00 210,105.00 255,105.00 300,105.00 345,105.00 390,105.00" fill="none" stroke="#b14b18" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="490" y="89" font-size="17">PRODUCTION</text>
+<path d="M490 245.0h320" stroke="#ddd"/><text x="485" y="249.0" text-anchor="end" font-size="12">0%</text>
+<path d="M490 175.0h320" stroke="#ddd"/><text x="485" y="179.0" text-anchor="end" font-size="12">50%</text>
+<path d="M490 105.0h320" stroke="#ddd"/><text x="485" y="109.0" text-anchor="end" font-size="12">100%</text>
+<text x="490" y="266" text-anchor="middle">1</text>
+<text x="535" y="266" text-anchor="middle">2</text>
+<text x="580" y="266" text-anchor="middle">3</text>
+<text x="625" y="266" text-anchor="middle">4</text>
+<text x="670" y="266" text-anchor="middle">5</text>
+<text x="715" y="266" text-anchor="middle">6</text>
+<text x="760" y="266" text-anchor="middle">7</text>
+<text x="805" y="266" text-anchor="middle">40</text>
+<polyline points="490,198.33 535,195.68 580,128.33 625,128.33 670,128.33 715,125.68 760,105.00 805,105.00" fill="none" stroke="#145a91" stroke-width="3" stroke-dasharray=""/>
+<polyline points="490,198.33 535,198.33 580,128.33 625,128.33 670,128.33 715,128.33 760,105.00 805,105.00" fill="none" stroke="#b14b18" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="75" y="321" font-size="17">DIRECT</text>
+<path d="M75 477.0h320" stroke="#ddd"/><text x="70" y="481.0" text-anchor="end" font-size="12">0%</text>
+<path d="M75 407.0h320" stroke="#ddd"/><text x="70" y="411.0" text-anchor="end" font-size="12">50%</text>
+<path d="M75 337.0h320" stroke="#ddd"/><text x="70" y="341.0" text-anchor="end" font-size="12">100%</text>
+<text x="75" y="498" text-anchor="middle">1</text>
+<text x="120" y="498" text-anchor="middle">2</text>
+<text x="165" y="498" text-anchor="middle">3</text>
+<text x="210" y="498" text-anchor="middle">4</text>
+<text x="255" y="498" text-anchor="middle">5</text>
+<text x="300" y="498" text-anchor="middle">6</text>
+<text x="345" y="498" text-anchor="middle">7</text>
+<text x="390" y="498" text-anchor="middle">40</text>
+<polyline points="75,427.68 120,383.67 165,360.33 210,360.33 255,357.68 300,337.00 345,337.00 390,337.00" fill="none" stroke="#145a91" stroke-width="3" stroke-dasharray=""/>
+<polyline points="75,430.33 120,383.67 165,360.33 210,360.33 255,360.33 300,337.00 345,337.00 390,337.00" fill="none" stroke="#b14b18" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="490" y="321" font-size="17">EXHAUSTIVE</text>
+<path d="M490 477.0h320" stroke="#ddd"/><text x="485" y="481.0" text-anchor="end" font-size="12">0%</text>
+<path d="M490 407.0h320" stroke="#ddd"/><text x="485" y="411.0" text-anchor="end" font-size="12">50%</text>
+<path d="M490 337.0h320" stroke="#ddd"/><text x="485" y="341.0" text-anchor="end" font-size="12">100%</text>
+<text x="490" y="498" text-anchor="middle">1</text>
+<text x="535" y="498" text-anchor="middle">2</text>
+<text x="580" y="498" text-anchor="middle">3</text>
+<text x="625" y="498" text-anchor="middle">4</text>
+<text x="670" y="498" text-anchor="middle">5</text>
+<text x="715" y="498" text-anchor="middle">6</text>
+<text x="760" y="498" text-anchor="middle">7</text>
+<text x="805" y="498" text-anchor="middle">40</text>
+<polyline points="490,427.68 535,383.67 580,360.33 625,360.33 670,357.68 715,337.00 760,337.00 805,337.00" fill="none" stroke="#145a91" stroke-width="3" stroke-dasharray=""/>
+<polyline points="490,430.33 535,430.33 580,360.33 625,360.33 670,360.33 715,360.33 760,337.00 805,337.00" fill="none" stroke="#b14b18" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="320" y="553">Additional query budget (discrete caps)</text></g></svg>

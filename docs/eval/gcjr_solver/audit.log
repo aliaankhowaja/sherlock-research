@@ -1,0 +1,12 @@
+191 original export hashes verified
+exported state-field dependencies match policy graph
+Trace-only compatible-family audit passed on 35520 rows
+direct False False 1665
+direct True True 7215
+exhaustive False False 1665
+exhaustive False True 555
+exhaustive True True 6660
+gcjr False False 370
+gcjr True True 8510
+production False False 2220
+production True True 6660

@@ -1,0 +1,26 @@
+docs/eval/replay_corpus/final/results.jsonl: OK
+docs/eval/replay_corpus/final/langgraph/results.jsonl: OK
+data/sherlock-replay-corpus/team/bench_solver.py: OK
+data/sherlock-replay-corpus/data/cases.jsonl: OK
+python/sherlock/uv.lock: OK
+python/sherlock/eval/gcjr_graph.py: OK
+python/sherlock/eval/evidence_search.py: OK
+python/sherlock/eval/final_replay.py: OK
+python/sherlock/src/sherlock/search.py: OK
+docs/eval/gcjr_solver/protocol.md: OK
+...............................                                          [100%]
+31 passed in 0.07s
+24576 graph/agent/outcome comparisons passed
+191 original export hashes verified
+exported state-field dependencies match policy graph
+Trace-only compatible-family audit passed on 35520 rows
+direct False False 1665
+direct True True 7215
+exhaustive False False 1665
+exhaustive False True 555
+exhaustive True True 6660
+gcjr False False 370
+gcjr True True 8510
+production False False 2220
+production True True 6660
+Verified fresh primary runs in /tmp/tmp.o4GxiTdFRc
