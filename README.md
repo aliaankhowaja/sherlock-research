@@ -1,16 +1,14 @@
 # Sherlock
 
-Sherlock finds which agent in a multi-agent LangGraph team broke a run. You give it a failed run and a run
-that passed. It replays the recorded run offline (no live model calls), restores one agent's behaviour at a
-time, and reports the smallest set of agents to blame, or says "cannot say".
+Sherlock replays a failed workflow with selected node configurations restored from a passing reference. It searches for inclusion-minimal repairs relative to a fixed check and eligible patch universe; this does not identify a unique agent to blame. Unsupported replay requests remain unknown.
 
-This repository is the research fork: the engine, the evaluation harness and the experiment results.
-There is no product UI or server here — every claim is backed by a script that re-runs the experiment and
-by a committed result file a reviewer can diff against.
+This repository is the research fork: the engine, evaluation harness and experiment results. The production search policy uses assumption-dependent pruning. Direct-evidence search implements the paper's observational certificate in the evaluation harness; it is not a selectable production CLI policy.
+
+The current manuscript is in `docs/paper/sherlock.tex`. See [artifact access and reproduction](docs/paper/ARTIFACTS.md) for the frozen experiment revision and commands. The recorded solver corpus is gitignored and has no verified public download: full recorded-corpus reproduction requires inputs beyond a source-only clone. The synthetic comparison has a separate source release and reproduction procedure in `docs/eval/prospective_extension/COMPLETE_REPRODUCTION.md`.
 
 ## What you can verify
 
-Each experiment is reproducible from the code alone. Committed results live in `docs/eval/`:
+Committed results live in `docs/eval/`; reproduction requirements differ by experiment. The table below indexes the earlier supporting evaluations:
 
 | Result | Experiment | Script | Committed output |
 |---|---|---|---|
@@ -21,7 +19,7 @@ Each experiment is reproducible from the code alone. Committed results live in `
 | Scored tables (statistics) | Tables 1–5 of `docs/eval/metrics-spec.md` §2–§8 (Wilson/BCa CIs, exact McNemar, exact Wilcoxon + Hodges–Lehmann, Holm, TOST, MDEs, pass@t) re-derived from the committed artifacts | `python/sherlock/eval/score.py` | `docs/eval/score.json` / `score.md` |
 
 Method, scoring and known limitations of the planted evaluation: `docs/eval/README.md`.
-The pre-registered metrics, statistical protocol and decision rules for all experiments:
+The earlier locally specified metrics and statistical decision rules are recorded in:
 `docs/eval/metrics-spec.md` (commit it before running any 4-gate experiment; deviations go in its §14 log).
 Headline numbers are generated from `results.json` by `python -I scripts/gen-facts.py` into `docs/eval/facts.md`.
 
