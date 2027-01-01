@@ -22,7 +22,7 @@ keys from the public datasets and produces the passing run, the failed run and t
 - **Sources (pinned):** AEGIS `Fancylalala/AEGIS` revision `b936269a5143e4450242d8628bff026bdc5bae18`
   (`Aegis-Bench/test.jsonl`, `Aegis-Training/val.jsonl`; key = `ground_truth.correct_answer`), and Who&When Pro
   `Leoxx/whowhen_pro` revision `0bd196c8a040841c4ae167ab33cc8151de246f1f` (`data/text.jsonl`; `task` parsed as JSON,
-  key = `task.answer`). Licences: MIT and CC-BY-4.0.
+  key = `task.answer`). Licences: MIT and CC-BY-4.0 for the listed source corpora; the released dataset card records component-scoped terms and grants no dataset-wide licence (including no CC-BY licence for SciBench-derived rows or generated replies).
 - **Benchmarks kept:** those one model call can answer from the question text alone: AEGIS `GSM8K`, `MATH`,
   `SciBench`; Who&When Pro `math`, `scibench`, `simpleqa_verified`. Excluded: benchmarks that need files, tools or
   the web (GAIA, tablebench, dsqa, databench, dabench, dacode, kramabench), code benchmarks, ALFWorld, and
