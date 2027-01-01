@@ -4,7 +4,7 @@ Sherlock replays a failed workflow with selected node configurations restored fr
 
 This repository is the research fork: the engine, evaluation harness and experiment results. The production search policy uses assumption-dependent pruning. Direct-evidence search implements the paper's observational certificate in the evaluation harness; it is not a selectable production CLI policy.
 
-The current manuscript is in `docs/paper/sherlock.tex`. See [artifact access and reproduction](docs/paper/ARTIFACTS.md) for the frozen experiment revision and commands. The recorded solver corpus is gitignored; its public export is at [AliAanKhowaja/sherlock-replay-corpus](https://huggingface.co/datasets/AliAanKhowaja/sherlock-replay-corpus), revision `a8dc462a44ed320beaf0233f59a2d8b5e99a83a2`. Full recorded-corpus reproduction requires that dataset in addition to a source-only clone. The synthetic comparison has a separate source release and reproduction procedure in `docs/eval/prospective_extension/COMPLETE_REPRODUCTION.md`.
+The current manuscript is in `docs/paper/sherlock.tex`. See [artifact access and reproduction](docs/paper/ARTIFACTS.md) for the frozen experiment revision and commands. The recorded solver corpus is gitignored; its public export is at [AliAanKhowaja/sherlock-replay-corpus](https://huggingface.co/datasets/AliAanKhowaja/sherlock-replay-corpus), revision `dddeee826062d329e921f4b9a2664cefb217ddee`. Full recorded-corpus reproduction requires that dataset in addition to a source-only clone. The synthetic comparison has a separate source release and reproduction procedure in `docs/eval/prospective_extension/COMPLETE_REPRODUCTION.md`.
 
 ## What you can verify
 

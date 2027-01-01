@@ -5,7 +5,7 @@ question run through a small LangGraph team twice, a passing run and a failed ru
 runs share saved on tape and the benchmark's own answer key as the check. Design: [`../../notes/replay-corpus-plan.md`](../../notes/replay-corpus-plan.md).
 Code: branch `replay-corpus`, files listed under [Code](#code).
 
-**Pilot transcript review.** A human reviewer read all 30 pilot transcripts as required by the study plan. The authors confirmed completion. The exported dataset card reflects the earlier status. [Replay protocol](final/protocol.md)
+**Pilot transcript review.** A human reviewer read all 30 pilot transcripts as required by the study plan. The authors confirmed completion; the dataset card records this confirmation. [Replay protocol](final/protocol.md)
 
 ## Why a new corpus
 
@@ -22,7 +22,9 @@ keys from the public datasets and produces the passing run, the failed run and t
 - **Sources (pinned):** AEGIS `Fancylalala/AEGIS` revision `b936269a5143e4450242d8628bff026bdc5bae18`
   (`Aegis-Bench/test.jsonl`, `Aegis-Training/val.jsonl`; key = `ground_truth.correct_answer`), and Who&When Pro
   `Leoxx/whowhen_pro` revision `0bd196c8a040841c4ae167ab33cc8151de246f1f` (`data/text.jsonl`; `task` parsed as JSON,
-  key = `task.answer`). Licences: MIT and CC-BY-4.0 for the listed source corpora; the released dataset card records component-scoped terms and grants no dataset-wide licence (including no CC-BY licence for SciBench-derived rows or generated replies).
+  key = `task.answer`). Licences: MIT and CC-BY-4.0 for the listed source corpora; the released dataset card records
+  component-scoped terms and grants no dataset-wide licence (including no CC-BY licence for SciBench-derived rows or
+  generated replies).
 - **Benchmarks kept:** those one model call can answer from the question text alone: AEGIS `GSM8K`, `MATH`,
   `SciBench`; Who&When Pro `math`, `scibench`, `simpleqa_verified`. Excluded: benchmarks that need files, tools or
   the web (GAIA, tablebench, dsqa, databench, dabench, dacode, kramabench), code benchmarks, ALFWorld, and
@@ -172,6 +174,13 @@ Written to `python/sherlock/eval/.replay_corpus/` (not in git; about 320 MB):
 | `summary.md` | counts, rules, a table of every attempt |
 | `transcripts.md` | question and reply of every kept case (the first 30 are the pilot) |
 | `model_manifest.json` | model hash, server build and arguments, chat template hash, sampling, request settings |
+
+## Release audit
+
+[`privacy_scan.py`](privacy_scan.py) scans the exported files and every table field in all 186 SQLite recordings for
+common credential and contact-data patterns. The 2027-01-01 run found no credential patterns and found three public
+PyPI package-maintainer email addresses in cached package metadata in 137 recordings. Upstream notices and
+component-scoped terms are recorded in the released dataset card and [`docs/paper/ARTIFACTS.md`](../../paper/ARTIFACTS.md).
 
 ## Code
 
